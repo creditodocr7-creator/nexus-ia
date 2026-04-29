@@ -20,5 +20,5 @@ O **Nexus** é um assistente interativo via terminal desenvolvido em Python, pro
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/SEU_USUARIO/nexus-redteam.git](https://github.com/SEU_USUARIO/nexus-redteam.git)
+   git clone [https://github.com/creditodocr7/nexus-redteam.git](https://github.com/SEU_USUARIO/nexus-redteam.git)
    cd nexus-redteam
